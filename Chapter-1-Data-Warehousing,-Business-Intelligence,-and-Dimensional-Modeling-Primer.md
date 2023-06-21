@@ -19,3 +19,12 @@ the dw/bi system must present information in a timely way.
 the dw/bi system must be a secure bastion that protects the information assets.
 the dw/bi system must serve as the authoritative and trustworthy foundation for improved decision making.
 the business community must accept the dw/bi system to deem it successful.
+
+## DW/BI goals
+understand the business user. understnad theri job responsibilities, goals, and objectives. determine the decisions that the business users want to make with the help of the dw/bi system. Identify the "best users" who make effective high impact decisions. find potential new users and make them aware of dw bi capabilities.
+Deliver high quaility relevant and accessible information and analytics ot the business users. chose the most robust actionable data to present in the dwbi system carefully selected from the vast universe of possible datya sources in your org. Make the user interfaces and apps simple and template driven. make sure data is accurate and can be trusted, labeling it consistently across the enterprise. continuously monitor the accuracy of the data and analyses. adapt to changing user profiles, requirements and buisness prorities along with the availability of new data sources.
+Sustain the dwbi environment. take a portion of the credit for the business decisions made using the dwbi system, and use these successes to justify staffing and ongoing expenditures. update the dwbi system on the regular basis. maintain the business users trusts. keep the buisness users executive sponsors and it management happy. 
+
+## Dimensional modeling introduction
+Deliver data thats understandalbe to the business users. Deliver fast query performance.
+
